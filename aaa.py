@@ -2,7 +2,7 @@ import random
 import time
 
 x = random.randint(1,5500)
-y = 22
+y = 26
 while (y != x):
     print(y)
     y += 1
