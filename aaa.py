@@ -1,7 +1,7 @@
 import random
 import time
 
-x = random.randint(1,55)
+x = random.randint(1,5500)
 y = 22
 while (y != x):
     print(y)
